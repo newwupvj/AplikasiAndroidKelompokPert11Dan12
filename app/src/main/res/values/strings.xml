@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Simag</string>
+    <string name="list_view">List View</string>
+    <string name="grid_view">Grid View</string>
+    <string name="card_view">Card View</string>
+    <string name="apply_now">Apply Now</string>
+    <string name="position_name">Position Name</string>
+    <string name="company_name">Company Name</string>
+    <string name="location">Location</string>
+</resources>
